@@ -8,9 +8,7 @@
 - 🌐 Computer networks
 - 💻 Software development
 
-## 🚀 Featured Projects
-
-### ⚙️ Engineering
+## ⚙️ Engineering Projects
 
 | Project | Description |
 |---|---|
@@ -20,41 +18,12 @@
 | [corp-mail](https://github.com/huseinst2004-dev/corp-mail) | Internal LAN mail server design (mailcow + Nextcloud + attachment archiver) for 100 users |
 | [ip-pbx](https://github.com/huseinst2004-dev/ip-pbx) | بدالة IP داخلية — Internal SIP PBX on Debian and Asterisk *(experimental, not yet tested on real hardware)* |
 | [Ip-scan](https://github.com/huseinst2004-dev/Ip-scan) | ماسح الشبكة — Python network scanner with a GUI and CLI, CSV export |
-| [HomeGrid-eaas](https://github.com/huseinst2004-dev/HomeGrid-eaas) | الطاقة المنزلية كخدمة — Home battery and inverter as a service *(theoretical design, documentation only)* |
+| [AppPacker](https://github.com/huseinst2004-dev/AppPacker) | ناسخ التطبيقات — Export any Android app with all its split APKs into one shareable file |
+| [HomeGrid-eaas](https://github.com/huseinst2004-dev/HomeGrid-eaas) | الطاقة المنزلية كخدمة — Home battery and inverter as a service with ESP32 control *(theoretical design, documentation only)* |
 
-### 📱 Apps
+## 📦 More
 
-| Project | Description |
-|---|---|
-| [radio-mawja](https://github.com/huseinst2004-dev/radio-mawja) | راديو موجة — Arabic radio app (Flutter) |
-| [minbar](https://github.com/huseinst2004-dev/minbar) | منبر الحكمة — Audio sermons, rulings and poetry |
-| [mukaabat](https://github.com/huseinst2004-dev/mukaabat) | مكعّبات — Block-based coding playground for kids |
-| [AppPacker](https://github.com/huseinst2004-dev/AppPacker) | ناسخ التطبيقات — Export any Android app with all its split APKs into one file |
-| [daftar-app](https://github.com/huseinst2004-dev/daftar-app) | دفتر المحل — Shop ledger Android app |
-
-### 📚 Education & Arabic Grammar
-
-| Project | Description |
-|---|---|
-| [calculus-lab](https://github.com/huseinst2004-dev/calculus-lab) | مختبر التفاضل والتكامل — Animated interactive calculus lab for Iraqi 12th grade |
-| [mind-academy](https://github.com/huseinst2004-dev/mind-academy) | أكاديمية العقل — 200 Arabic facts for smarter thinking, works offline |
-| [adjective-diwan](https://github.com/huseinst2004-dev/adjective-diwan) | ديوان الصفة المشبهة — Interactive Arabic grammar tool |
-| [passive-participle-lab](https://github.com/huseinst2004-dev/passive-participle-lab) | مختبر اسم المفعول — Interactive Arabic grammar lab |
-
-### 🎮 Games
-
-| Project | Description |
-|---|---|
-| [raha-game](https://github.com/huseinst2004-dev/raha-game) | الهدوء أخلاق الجنة — A calming Arabic web game |
-| [falcon-eye](https://github.com/huseinst2004-dev/falcon-eye) | عين الصقر — Arabic spot-the-difference game for kids |
-| [Light-game](https://github.com/huseinst2004-dev/Light-game) | A 2D game |
-
-### 🏠 Everyday Life
-
-| Project | Description |
-|---|---|
-| [houseplant-care](https://github.com/huseinst2004-dev/houseplant-care) | رعاية نباتات الزينة — Watering & fertilizing reminders |
-| [pet-feeding-schedule](https://github.com/huseinst2004-dev/pet-feeding-schedule) | جدول تغذية الحيوانات الأليفة — Meal schedule & portion guide |
+Apps, educational tools and games: [radio-mawja](https://github.com/huseinst2004-dev/radio-mawja) · [minbar](https://github.com/huseinst2004-dev/minbar) · [mukaabat](https://github.com/huseinst2004-dev/mukaabat) · [calculus-lab](https://github.com/huseinst2004-dev/calculus-lab) · [mind-academy](https://github.com/huseinst2004-dev/mind-academy) · [falcon-eye](https://github.com/huseinst2004-dev/falcon-eye) · [raha-game](https://github.com/huseinst2004-dev/raha-game)
 
 ---
 
@@ -62,6 +31,6 @@
 
 ## 👋 نبذة بالعربية
 
-أنا **حسين الهلالي**، مهندس ورئيس مهندسين، تمتد خبرتي من الكهرباء والإلكترونيات ومنظومات السيطرة إلى شبكات الحاسوب والبرمجيات. تجد هنا مشاريع في الشبكات والطاقة، وتطبيقات وألعاباً عربية، وأدوات تعليمية لقواعد اللغة والرياضيات.
+أنا **حسين الهلالي**، مهندس ورئيس مهندسين، تمتد خبرتي من الكهرباء والإلكترونيات ومنظومات السيطرة إلى شبكات الحاسوب والبرمجيات. تجد هنا مشاريع في الشبكات والخوادم والأمن والطاقة، إضافة إلى تطبيقات وأدوات تعليمية.
 
 </div>
