@@ -5,7 +5,7 @@
 
 **Engineer & Chief Engineer** working across electrical, electronics and control systems, computer networks and software.
 
-> 💬 Have an idea, a bug, or want to help? Open an issue or start a discussion on any project below. Feedback is welcome.
+> 💬 Have an idea, a bug, or want to help? Open an issue on any project below. Feedback is welcome, even a one-line one.
 
 ## 🛠️ Areas of Expertise
 
@@ -17,16 +17,22 @@
 
 ## ⚙️ Engineering Projects
 
-| Project | Description | Stars |
-|---|---|---|
-| [NahrOS](https://github.com/huseinst2004-dev/NahrOS) | نظام راوتر مفتوح المصدر — Open-source router OS that boots from USB (Debian-based, alpha) | ![](https://img.shields.io/github/stars/huseinst2004-dev/NahrOS?style=social) |
-| [HomeVault](https://github.com/huseinst2004-dev/HomeVault) | خزنة البيت — Home file server for phones & PCs on your router ([demo video](https://github.com/huseinst2004-dev/HomeVault/releases/tag/v1.0.0)) | ![](https://img.shields.io/github/stars/huseinst2004-dev/HomeVault?style=social) |
-| [StackGuard](https://github.com/huseinst2004-dev/StackGuard) | Defensive Windows x64 tool that scans dynamically created code and the stack before it executes | ![](https://img.shields.io/github/stars/huseinst2004-dev/StackGuard?style=social) |
-| [corp-mail](https://github.com/huseinst2004-dev/corp-mail) | Internal LAN mail server design (mailcow + Nextcloud + archiver) for 100 users | ![](https://img.shields.io/github/stars/huseinst2004-dev/corp-mail?style=social) |
-| [ip-pbx](https://github.com/huseinst2004-dev/ip-pbx) | بدالة IP داخلية — Internal SIP PBX on Debian and Asterisk *(experimental)* | ![](https://img.shields.io/github/stars/huseinst2004-dev/ip-pbx?style=social) |
-| [Ip-scan](https://github.com/huseinst2004-dev/Ip-scan) | ماسح الشبكة — Python network scanner with GUI and CLI, CSV export | ![](https://img.shields.io/github/stars/huseinst2004-dev/Ip-scan?style=social) |
-| [AppPacker](https://github.com/huseinst2004-dev/AppPacker) | ناسخ التطبيقات — Export any Android app with all split APKs into one file ([download](https://github.com/huseinst2004-dev/AppPacker/releases/tag/v1.0.0)) | ![](https://img.shields.io/github/stars/huseinst2004-dev/AppPacker?style=social) |
-| [HomeGrid-eaas](https://github.com/huseinst2004-dev/HomeGrid-eaas) | الطاقة المنزلية كخدمة — Home battery as a service with ESP32 *(theoretical design)* | ![](https://img.shields.io/github/stars/huseinst2004-dev/HomeGrid-eaas?style=social) |
+| Project | Category | What it does | Status |
+|---|---|---|---|
+| [**NahrOS**](https://github.com/huseinst2004-dev/NahrOS) | Systems / Networking | نظام راوتر مفتوح المصدر — Open-source router OS that boots from USB (Debian-based) | 🟠 Alpha |
+| [**HomeVault**](https://github.com/huseinst2004-dev/HomeVault) | Home storage | خزنة البيت — Home file server for phones & PCs on your router ([demo video](https://github.com/huseinst2004-dev/HomeVault/releases/tag/v1.0.0)) | 🟢 Demo ready |
+| [**AppPacker**](https://github.com/huseinst2004-dev/AppPacker) | Android | ناسخ التطبيقات — Export any Android app with all split APKs into one file ([download](https://github.com/huseinst2004-dev/AppPacker/releases/tag/v1.0.0)) | 🟢 Released |
+| [**StackGuard**](https://github.com/huseinst2004-dev/StackGuard) | Security | Defensive Windows x64 tool that scans dynamically created code and the stack before it executes | 🟡 Prototype |
+| [**Ip-scan**](https://github.com/huseinst2004-dev/Ip-scan) | Networking | ماسح الشبكة — Python network scanner with GUI and CLI, CSV export | 🟢 Active |
+| [**corp-mail**](https://github.com/huseinst2004-dev/corp-mail) | Infrastructure | Internal LAN mail server design (mailcow + Nextcloud + archiver) for 100 users | 🔵 Design |
+| [**ip-pbx**](https://github.com/huseinst2004-dev/ip-pbx) | Telephony | بدالة IP داخلية — Internal SIP PBX on Debian and Asterisk | 🟠 Experimental |
+| [**HomeGrid-eaas**](https://github.com/huseinst2004-dev/HomeGrid-eaas) | Energy & control | الطاقة المنزلية كخدمة — Home battery as a service with ESP32 | ⚪ Theoretical |
+
+## 🙋 Looking for feedback
+
+- 🚗 **[car-cinema](https://github.com/huseinst2004-dev/car-cinema)** — an Android Auto video app that works on the emulator but is rejected on a real car. [Read the findings](https://github.com/huseinst2004-dev/car-cinema/issues/1) and tell me if you know a way around it.
+- 🔧 Try **HomeVault** or **Ip-scan** and open an issue on its repository with what broke or what is missing.
+- 🌐 More about me: [huseinst2004-dev.github.io](https://huseinst2004-dev.github.io)
 
 <details>
 <summary><b>📦 More: apps, educational tools and games (click to expand)</b></summary>
