@@ -3,7 +3,7 @@
 ![Followers](https://img.shields.io/github/followers/huseinst2004-dev?style=for-the-badge&logo=github&label=Followers)
 ![Profile views](https://komarev.com/ghpvc/?username=huseinst2004-dev&style=for-the-badge&label=Profile+views)
 
-**Engineer & Chief Engineer** working across electrical, electronics and control systems, computer networks and software.
+**Engineer** working across software, cloud systems, networks, solar energy, control systems and electrical engineering.
 
 > 💬 Have an idea, a bug, or want to help? Open an issue on any project below. Feedback is welcome, even a one-line one.
 
@@ -37,6 +37,17 @@
 
 No account needed, minimal permissions. Follow updates on [Facebook](https://www.facebook.com/hussein.dev.hilaly/).
 
+## 🧪 Libraries and native apps
+
+| Project | Language | What it does |
+|---|---|---|
+| [**solar-toolkit**](https://github.com/huseinst2004-dev/solar-toolkit) | Python | Solar library: sun position, clear-sky irradiance, optimal tilt, yield, cable drop and inverter sizing, tested against pvlib |
+| [**calculus-lab-android**](https://github.com/huseinst2004-dev/calculus-lab-android) | Kotlin / Compose | Native calculus lab with 10 interactive lessons (beta, not yet tested on a device) |
+| [**mind-academy-android**](https://github.com/huseinst2004-dev/mind-academy-android) | Kotlin / Compose | 200 facts to grow the mind, native version (beta) |
+| [**clipstrip**](https://github.com/huseinst2004-dev/clipstrip) | Kotlin | Android keyboard (IME) that keeps a clipboard history |
+| [**rafidain-maps**](https://github.com/huseinst2004-dev/rafidain-maps) | Python / JavaScript | Arabic map viewer that reads FalconLite maps through a local server |
+| [**calculator**](https://github.com/huseinst2004-dev/calculator) | Java | Android calculator (source only) |
+
 ## 🙋 Looking for feedback
 
 - 🚗 **[car-cinema](https://github.com/huseinst2004-dev/car-cinema)** — an Android Auto video app that works on the emulator but is rejected on a real car. [Read the findings](https://github.com/huseinst2004-dev/car-cinema/issues/1) and tell me if you know a way around it.
@@ -67,7 +78,7 @@ No account needed, minimal permissions. Follow updates on [Facebook](https://www
 
 ## 👋 نبذة بالعربية
 
-أنا **حسين الهلالي**، مهندس ورئيس مهندسين، تمتد خبرتي من الكهرباء والإلكترونيات ومنظومات السيطرة إلى شبكات الحاسوب والبرمجيات. تجد هنا مشاريع في الشبكات والخوادم والأمن والطاقة، إضافة إلى تطبيقات وأدوات تعليمية.
+أنا **حسين الهلالي**، مهندس، تمتد خبرتي من البرمجيات والأنظمة السحابية والشبكات إلى الطاقة الشمسية ومنظومات التحكم والكهرباء. تجد هنا مشاريع في الشبكات والخوادم والأمن والطاقة، إضافة إلى تطبيقات وأدوات تعليمية.
 
 💬 عندك فكرة أو ملاحظة؟ افتح Issue أو نقاشاً في أي مشروع.
 
