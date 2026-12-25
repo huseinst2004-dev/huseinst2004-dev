@@ -28,6 +28,15 @@
 | [**ip-pbx**](https://github.com/huseinst2004-dev/ip-pbx) | Telephony | بدالة IP داخلية — Internal SIP PBX on Debian and Asterisk | 🟠 Experimental |
 | [**HomeGrid-eaas**](https://github.com/huseinst2004-dev/HomeGrid-eaas) | Energy & control | الطاقة المنزلية كخدمة — Home battery as a service with ESP32 | ⚪ Theoretical |
 
+## 📱 Apps on Google Play
+
+| App | What it does |
+|---|---|
+| [**الشامل في القواعد**](https://play.google.com/store/apps/details?id=com.shamilqawaid.app) | Arabic grammar made easy for students |
+| [**تحفيظ القرآن الكريم** (Quran Hifz)](https://play.google.com/store/apps/details?id=com.hifz.quran_hifz) | Memorize and review the Quran, with offline listening |
+
+No account needed, minimal permissions. Follow updates on [Facebook](https://www.facebook.com/hussein.dev.hilaly/).
+
 ## 🙋 Looking for feedback
 
 - 🚗 **[car-cinema](https://github.com/huseinst2004-dev/car-cinema)** — an Android Auto video app that works on the emulator but is rejected on a real car. [Read the findings](https://github.com/huseinst2004-dev/car-cinema/issues/1) and tell me if you know a way around it.
