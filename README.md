@@ -69,8 +69,9 @@ No account needed, minimal permissions. Follow updates on [Facebook](https://www
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=huseinst2004-dev&show_icons=true&theme=default&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=huseinst2004-dev&layout=compact&hide_border=true)
+![GitHub summary](assets/stats.svg)
+
+<sub>Drawn by a weekly GitHub Action from the public API (see `scripts/make_stats.py`). Languages are measured in bytes of code across public, non-fork repositories.</sub>
 
 ---
 
