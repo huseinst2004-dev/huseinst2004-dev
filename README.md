@@ -28,14 +28,13 @@
 | [**ip-pbx**](https://github.com/huseinst2004-dev/ip-pbx) | Telephony | بدالة IP داخلية — Internal SIP PBX on Debian and Asterisk | 🟠 Experimental |
 | [**HomeGrid-eaas**](https://github.com/huseinst2004-dev/HomeGrid-eaas) | Energy & control | الطاقة المنزلية كخدمة — Home battery as a service with ESP32 | ⚪ Theoretical |
 
-## 📱 Apps on Google Play
+## 📱 Android apps (Google Play)
 
 | App | What it does |
 |---|---|
 | [**الشامل في القواعد**](https://play.google.com/store/apps/details?id=com.shamilqawaid.app) | Arabic grammar made easy for students |
 | [**تحفيظ القرآن الكريم** (Quran Hifz)](https://play.google.com/store/apps/details?id=com.hifz.quran_hifz) | Memorize and review the Quran, with offline listening |
-
-| [**رفيق زيارة مسجد السهلة** (Al-Sahla Mosque Companion)](https://github.com/huseinst2004-dev/sahla-privacy) | Offline visit guide in Arabic, English, Persian and Urdu: map, stations, supplications. Closed testing on Google Play, no permissions, no data collected |
+| [**رفيق زيارة مسجد السهلة** (Al-Sahla Mosque Companion)](https://github.com/huseinst2004-dev/sahla-privacy) | Offline visit guide in Arabic, English, Persian and Urdu: map, stations, supplications. In closed testing on Google Play (not public yet), no permissions, no data collected |
 
 No account needed, minimal permissions. Follow updates on [Facebook](https://www.facebook.com/hussein.dev.hilaly/).
 
