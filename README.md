@@ -35,6 +35,8 @@
 | [**الشامل في القواعد**](https://play.google.com/store/apps/details?id=com.shamilqawaid.app) | Arabic grammar made easy for students |
 | [**تحفيظ القرآن الكريم** (Quran Hifz)](https://play.google.com/store/apps/details?id=com.hifz.quran_hifz) | Memorize and review the Quran, with offline listening |
 
+| [**رفيق زيارة مسجد السهلة** (Al-Sahla Mosque Companion)](https://github.com/huseinst2004-dev/sahla-privacy) | Offline visit guide in Arabic, English, Persian and Urdu: map, stations, supplications. Closed testing on Google Play, no permissions, no data collected |
+
 No account needed, minimal permissions. Follow updates on [Facebook](https://www.facebook.com/hussein.dev.hilaly/).
 
 ## 🧪 Libraries and native apps
