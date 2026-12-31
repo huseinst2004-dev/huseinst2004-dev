@@ -32,9 +32,9 @@
 
 | App | What it does |
 |---|---|
-| [**الشامل في القواعد**](https://play.google.com/store/apps/details?id=com.shamilqawaid.app) | Arabic grammar made easy for students |
-| [**تحفيظ القرآن الكريم** (Quran Hifz)](https://play.google.com/store/apps/details?id=com.hifz.quran_hifz) | Memorize and review the Quran, with offline listening |
-| [**رفيق زيارة مسجد السهلة** (Al-Sahla Mosque Companion)](https://play.google.com/store/apps/details?id=com.sahlamosque.guide) | Offline visit guide in Arabic, English, Persian and Urdu: map, stations, supplications. No permissions, no data collected; [privacy policy](https://huseinst2004-dev.github.io/sahla-privacy/) |
+| [**الشامل في القواعد**](https://play.google.com/store/apps/details?id=com.shamilqawaid.app) | Arabic grammar made easy for students. [⬇ Download on Google Play](https://play.google.com/store/apps/details?id=com.shamilqawaid.app) |
+| [**تحفيظ القرآن الكريم** (Quran Hifz)](https://play.google.com/store/apps/details?id=com.hifz.quran_hifz) | Memorize and review the Quran, with offline listening. [⬇ Download on Google Play](https://play.google.com/store/apps/details?id=com.hifz.quran_hifz) |
+| [**رفيق زيارة مسجد السهلة** (Al-Sahla Mosque Companion)](https://play.google.com/store/apps/details?id=com.sahlamosque.guide) | Offline visit guide in Arabic, English, Persian and Urdu: map, stations, supplications. No permissions, no data collected. [⬇ Download on Google Play](https://play.google.com/store/apps/details?id=com.sahlamosque.guide) · [privacy policy](https://huseinst2004-dev.github.io/sahla-privacy/) |
 
 No account needed, minimal permissions. Follow updates on [Facebook](https://www.facebook.com/hussein.dev.hilaly/).
 
